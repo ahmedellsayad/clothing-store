@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop considered everyday menswear from Elsayad." />
+  <meta name="theme-color" content="#f5f2eb" />
+  <title>Shop — Elsayad Menswear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&family=El+Messiri:wght@400;500;600;700&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="i18n.js" defer></script><script src="app.js" defer></script>
+</head>
+
+<body data-page="shop">
+  <header class="site-header">
+    <div class="header-inner page-width"><button class="icon-button mobile-menu-button" aria-label="Open menu"
+        aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg></button><a class="wordmark" href="index.html" aria-label="Elsayad home"><span
+          class="wordmark-name">EL<span>S</span>AYAD<i>.</i></span><span class="wordmark-caption">MENSWEAR · EST.
+          2025</span></a>
+      <nav class="main-nav" aria-label="Main navigation"><a class="nav-link" data-nav="home"
+          href="index.html">Home</a><a class="nav-link" data-nav="shirts" href="shirts.html">Shirts</a><a
+          class="nav-link" data-nav="tshirts" href="tshirts.html">T-Shirts</a><a class="nav-link" data-nav="jackets"
+          href="jackets.html">Jackets</a><a class="nav-link" data-nav="pants" href="pants.html">Pants</a><a
+          class="nav-link" data-nav="outfits" href="outfits.html">Outfits</a><a class="nav-link" data-nav="contact" href="contact.html#contact">Contact us</a></nav>
+      <div class="header-actions"><button class="icon-button search-toggle" aria-label="Search products"
+          aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <path d="m16 16 4.5 4.5" />
+          </svg></button><button class="icon-button cart-button" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"
+            aria-hidden="true">
+            <path d="M4 5h2l2.1 10.1a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 1.9-1.4L21 9H7" />
+            <circle cx="10" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg><span class="cart-count" aria-live="polite">0</span></button></div>
+    </div>
+    <div class="search-panel page-width" hidden><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8" />
+          <path d="m16 16 4.5 4.5" />
+        </svg><input type="search" placeholder="Search products..." aria-label="Search products" /><button
+          class="search-close" aria-label="Close search">×</button></label></div>
+  </header>
+  <main>
+    <section class="page-intro page-width"><span class="eyebrow"><span class="eyebrow-line"></span> SHOP
+        EVERYTHING</span>
+      <h1>Find your <span>next favorite.</span></h1>
+      <p>All the pieces. One place.</p>
+    </section>
+    <section class="shop-section">
+      <div class="page-width">
+        <div class="shop-toolbar"><span class="results-count"></span>
+          <div class="product-filters" role="group" aria-label="Filter products"><button class="filter-button active"
+              data-filter="All">All</button><button class="filter-button" data-filter="Shirts">Shirts</button><button
+              class="filter-button" data-filter="T-Shirts">T-Shirts</button><button class="filter-button"
+              data-filter="Jackets">Jackets</button><button class="filter-button"
+              data-filter="Pants">Pants</button><button class="filter-button"
+              data-filter="Outfits">Outfits</button><button class="filter-button" data-filter="sale">Sale</button></div>
+        </div>
+        <div class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand"><a class="wordmark" href="index.html"><span
+            class="wordmark-name">EL<span>S</span>AYAD<i>.</i></span><span class="wordmark-caption">MENSWEAR · EST.
+            2025</span></a>
+        <p>Thoughtful everyday menswear.<br />Made to feel like you.</p>
+      </div>
+      <div class="footer-column"><strong>SHOP</strong><a href="shop.html">All products</a><a
+          href="shop.html?category=Shirts">Shirts</a><a href="shop.html?category=Jackets">Jackets</a><a
+          href="shop.html?category=T-Shirts">T-Shirts</a></div>
+      <div class="footer-column"><strong>HERE TO HELP</strong><a href="contact.html#contact">Contact us</a><a href="contact.html#complaint">Submit a complaint</a><a
+          href="about.html#shipping">Shipping &amp; delivery</a><a href="about.html#returns">Returns &amp;
+          exchanges</a><a href="about.html#faq">FAQs</a></div>
+      <div class="footer-column"><strong>FOLLOW ALONG</strong><a href="#instagram">Instagram ↗</a><a
+          href="#facebook">Facebook ↗</a><a href="#tiktok">TikTok ↗</a></div>
+    </div>
+    <div class="footer-bottom page-width"><span>© 2025 Elsayad. All rights reserved.</span><span>Made with care in Egypt
+        <span class="footer-heart">♥</span></span></div>
+  </footer>
+  <div class="overlay" hidden></div>
+  <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true" inert>
+    <div class="cart-header">
+      <div><span class="eyebrow">YOUR PICKS</span>
+        <h2>Your bag <span class="drawer-count">(0)</span></h2>
+      </div><button class="icon-button cart-close" aria-label="Close shopping bag">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-empty"><span>✳</span><strong>Your bag is taking a break.</strong>
+      <p>Find something you’ll love wearing.</p><a class="button button-dark continue-shopping" href="shop.html">Explore
+        the collection</a>
+    </div>
+    <div class="cart-footer" hidden>
+      <div class="cart-subtotal"><span>Subtotal</span><strong></strong></div>
+      <p>Shipping and discounts are calculated at checkout.</p><button
+        class="button button-dark checkout-button">Continue to checkout <span>↗</span></button>
+    </div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>

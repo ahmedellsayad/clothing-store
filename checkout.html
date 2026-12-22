@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f2eb" />
+    <title>إتمام الطلب — Elsayad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&family=El+Messiri:wght@400;500;600;700&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="i18n.js" defer></script><script src="checkout.js" defer></script>
+  </head>
+  <body class="checkout-page">
+    <header class="checkout-header">
+      <a class="wordmark" href="index.html" aria-label="Elsayad home">
+        <span class="wordmark-name">EL<span>S</span>AYAD<i>.</i></span>
+        <span class="wordmark-caption">MENSWEAR · EST. 2025</span>
+      </a>
+      <div class="checkout-header-actions"><a class="checkout-return" href="shop.html">العودة للتسوق</a><a class="icon-button favorites-link" href="favorites.html" aria-label="Open favorites" title="Open favorites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.7a5.5 5.5 0 0 0-7.8 0L12 5.8l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.4 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg><span class="favorites-count" aria-live="polite" hidden>0</span></a></div>
+    </header>
+    <main class="checkout-main">
+      <div class="checkout-title">
+        <span class="eyebrow">إتمام الطلب</span>
+        <h1>بيانات التوصيل</h1>
+        <p>اكتب بياناتك كاملة لتجهيز طلبك. كل الحقول مطلوبة.</p>
+      </div>
+      <div class="checkout-layout">
+        <form class="checkout-form" novalidate>
+          <section class="checkout-section">
+            <h2>بيانات التواصل</h2>
+            <div class="checkout-fields">
+              <label class="checkout-field checkout-field-full"><span>الاسم بالكامل</span><input name="name" autocomplete="name" required /></label>
+              <label class="checkout-field checkout-field-full"><span>البريد الإلكتروني</span><input type="email" name="email" autocomplete="email" required /></label>
+              <label class="checkout-field"><span>كود البلد</span><select name="countryCode" required>
+                <option value="+20" selected>مصر (+20)</option><option value="+966">السعودية (+966)</option><option value="+971">الإمارات (+971)</option><option value="+965">الكويت (+965)</option><option value="+974">قطر (+974)</option><option value="+973">البحرين (+973)</option><option value="+962">الأردن (+962)</option><option value="+44">المملكة المتحدة (+44)</option><option value="+1">الولايات المتحدة (+1)</option>
+              </select></label>
+              <label class="checkout-field"><span>رقم الموبايل</span><input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" pattern="[0-9+() -]{7,20}" title="اكتب رقم موبايل صحيحًا" required /></label>
+            </div>
+          </section>
+          <section class="checkout-section">
+            <h2>عنوان التوصيل</h2>
+            <div class="checkout-fields">
+              <label class="checkout-field"><span>الدولة</span><input name="country" autocomplete="country-name" value="مصر" data-i18n-value="Egypt" data-i18n-value-ar="مصر" required /></label>
+              <label class="checkout-field"><span>المحافظة / المنطقة</span><input name="region" autocomplete="address-level1" required /></label>
+              <label class="checkout-field"><span>المدينة</span><input name="city" autocomplete="address-level2" required /></label>
+              <label class="checkout-field"><span>الحي</span><input name="district" required /></label>
+              <label class="checkout-field checkout-field-full"><span>الشارع والعنوان بالتفصيل</span><input name="street" autocomplete="street-address" required /></label>
+              <label class="checkout-field"><span>رقم المبنى</span><input name="building" required /></label>
+              <label class="checkout-field"><span>الدور / الشقة</span><input name="apartment" required /></label>
+              <label class="checkout-field checkout-field-full"><span>الرمز البريدي</span><input name="postalCode" autocomplete="postal-code" inputmode="numeric" required /></label>
+            </div>
+          </section>
+          <section class="checkout-section">
+            <h2>طريقة الدفع</h2>
+            <label class="checkout-field checkout-field-full"><span>اختار طريقة الدفع</span><select name="paymentMethod" required><option value="" selected disabled>اختار طريقة الدفع</option><option value="cash-on-delivery">الدفع نقدًا عند الاستلام</option></select></label>
+          </section>
+          <p class="checkout-notice" role="status" aria-live="polite"></p>
+          <button class="button button-dark checkout-submit" type="submit">تأكيد البيانات</button>
+          <p class="checkout-disclaimer">الموقع غير متصل حاليًا بنظام الطلبات أو الدفع؛ لن يتم إرسال بياناتك أو تحصيل أي مبلغ.</p>
+        </form>
+        <aside class="checkout-summary" aria-labelledby="checkout-summary-title">
+          <h2 id="checkout-summary-title">ملخص الطلب</h2>
+          <div class="checkout-summary-items"></div>
+          <div class="checkout-total"><span>إجمالي المنتجات</span><strong></strong></div>
+          <a class="checkout-summary-return" href="shop.html">متابعة التسوق</a>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
